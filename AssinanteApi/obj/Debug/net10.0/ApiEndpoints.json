@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "BuscaTodos",
+    "RelativePath": "api/Assinante",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "Cria",
+    "RelativePath": "api/Assinante",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "AssinanteApi.DTOs.AssinanteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "BuscaPorId",
+    "RelativePath": "api/Assinante/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "Atualiza",
+    "RelativePath": "api/Assinante/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "AssinanteApi.DTOs.AssinanteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "Deleta",
+    "RelativePath": "api/Assinante/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssinanteApi.Controllers.AssinanteController",
+    "Method": "Desativa",
+    "RelativePath": "api/Assinante/{id}/desativar",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

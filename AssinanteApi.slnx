@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="AssinanteApi.Domain/AssinanteApi.Domain.csproj" />
+  <Project Path="AssinanteApi.Tests/AssinanteApi.Tests.csproj" />
+  <Project Path="AssinanteApi/AssinanteApi.csproj" />
+</Solution>
