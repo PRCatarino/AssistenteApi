@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\testeVagaJunior\\AssistenteApi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0525AA84-D283-5226-14C8-2C7C64286E83}|AssinanteApi\\AssinanteApi.csproj|c:\\testevagajunior\\assistenteapi\\assinanteapi\\services\\assinanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0525AA84-D283-5226-14C8-2C7C64286E83}|AssinanteApi\\AssinanteApi.csproj|solutionrelative:assinanteapi\\services\\assinanteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72D23A2-3E3E-AD69-0584-2C36C1F84B7A}|AssinanteApi.Domain\\AssinanteApi.Domain.csproj|c:\\testevagajunior\\assistenteapi\\assinanteapi.domain\\models\\assinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72D23A2-3E3E-AD69-0584-2C36C1F84B7A}|AssinanteApi.Domain\\AssinanteApi.Domain.csproj|solutionrelative:assinanteapi.domain\\models\\assinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D70E1D19-8FE2-CBEB-E972-C54D66FB9A64}|AssinanteApi.Tests\\AssinanteApi.Tests.csproj|c:\\testevagajunior\\assistenteapi\\assinanteapi.tests\\testesasssinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D70E1D19-8FE2-CBEB-E972-C54D66FB9A64}|AssinanteApi.Tests\\AssinanteApi.Tests.csproj|solutionrelative:assinanteapi.tests\\testesasssinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,17 +22,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Assinantes.cs",
+              "DocumentMoniker": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi.Domain\\Models\\Assinantes.cs",
+              "RelativeDocumentMoniker": "AssinanteApi.Domain\\Models\\Assinantes.cs",
+              "ToolTip": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi.Domain\\Models\\Assinantes.cs",
+              "RelativeToolTip": "AssinanteApi.Domain\\Models\\Assinantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:28:32.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AssinanteService.cs",
+              "DocumentMoniker": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi\\Services\\AssinanteService.cs",
+              "RelativeDocumentMoniker": "AssinanteApi\\Services\\AssinanteService.cs",
+              "ToolTip": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi\\Services\\AssinanteService.cs",
+              "RelativeToolTip": "AssinanteApi\\Services\\AssinanteService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwDQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:20:01.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "TestesAsssinantes.cs",
               "DocumentMoniker": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi.Tests\\TestesAsssinantes.cs",
               "RelativeDocumentMoniker": "AssinanteApi.Tests\\TestesAsssinantes.cs",
               "ToolTip": "C:\\testeVagaJunior\\AssistenteApi\\AssinanteApi.Tests\\TestesAsssinantes.cs",
               "RelativeToolTip": "AssinanteApi.Tests\\TestesAsssinantes.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAcwGUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAIcAAAAAAAAAAAA3wKAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-17T18:53:14.774Z",
               "EditorCaption": ""

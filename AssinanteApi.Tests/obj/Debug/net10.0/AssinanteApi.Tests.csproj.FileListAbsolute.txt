@@ -175,3 +175,4 @@ C:\testeVagaJunior\AssistenteApi\AssinanteApi.Tests\bin\Debug\net10.0\runtimes\w
 C:\testeVagaJunior\AssistenteApi\AssinanteApi.Tests\bin\Debug\net10.0\AssinanteApi.dll
 C:\testeVagaJunior\AssistenteApi\AssinanteApi.Tests\bin\Debug\net10.0\AssinanteApi.pdb
 C:\testeVagaJunior\AssistenteApi\AssinanteApi.Tests\obj\Debug\net10.0\AssinanteApi.Tests.genruntimeconfig.cache
+C:\testeVagaJunior\AssistenteApi\AssinanteApi.Tests\obj\Debug\net10.0\AssinanteApi.Tests.sourcelink.json

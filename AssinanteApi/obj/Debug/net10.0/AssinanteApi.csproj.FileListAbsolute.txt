@@ -170,3 +170,4 @@ C:\testeVagaJunior\AssistenteApi\AssinanteApi\bin\Debug\net10.0\ru\Microsoft.Cod
 C:\testeVagaJunior\AssistenteApi\AssinanteApi\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\testeVagaJunior\AssistenteApi\AssinanteApi\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\testeVagaJunior\AssistenteApi\AssinanteApi\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\testeVagaJunior\AssistenteApi\AssinanteApi\obj\Debug\net10.0\AssinanteApi.sourcelink.json

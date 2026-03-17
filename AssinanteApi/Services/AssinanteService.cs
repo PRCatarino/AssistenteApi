@@ -1,8 +1,9 @@
 ﻿using AssinanteApi.Data;
-using AssinanteApi.DTOs;
 using AssinanteApi.Domain.Models;
-using Microsoft.EntityFrameworkCore;
+using AssinanteApi.DTOs;
 using Microsoft.AspNetCore.Diagnostics;
+using Microsoft.EntityFrameworkCore;
+using System.Text.RegularExpressions;
 
 namespace AssinanteApi.Services
 {
@@ -44,16 +45,30 @@ namespace AssinanteApi.Services
         }
         public async Task<AssinanteResponse> CriaAssinante(AssinanteRequest assinanteRequest)
         {
-            if (string.IsNullOrWhiteSpace(assinanteRequest.NomeCompleto) || string.IsNullOrWhiteSpace(assinanteRequest.Email))
-            {
-                throw new Exception("Dados inválidos");
-            }
+            if (string.IsNullOrWhiteSpace(assinanteRequest.NomeCompleto))
+                throw new Exception("Nome completo é obrigatório.");
+
+            if (string.IsNullOrWhiteSpace(assinanteRequest.Email) ||
+                !Regex.IsMatch(assinanteRequest.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+                throw new Exception("E-mail inválido.");
+
+            if (assinanteRequest.DataInicioAssinatura > DateTime.UtcNow)
+                throw new Exception("A data de início não pode ser maior que a data atual.");
+
+            if (assinanteRequest.ValorMensal <= 0)
+                throw new Exception("O valor mensal deve ser maior que zero.");
+
+            var hoje = DateTime.UtcNow.Date;
+            var dataInicio = assinanteRequest.DataInicioAssinatura.Date;
+
+            var meses = ((hoje.Year - dataInicio.Year) * 12) + hoje.Month - dataInicio.Month;
+
+            if (meses < 0)
+                throw new Exception("A data de início da assinatura não pode ser maior que a data atual.");
 
             var emailExiste = await _context.Assinantes.AnyAsync(a => a.Email == assinanteRequest.Email);
             if (emailExiste)
-            {
                 throw new Exception("Já existe um assinante com esse e-mail.");
-            }
 
             var assinante = new Assinantes
             {
@@ -80,13 +95,31 @@ namespace AssinanteApi.Services
         public async Task<AssinanteResponse> AtualizaAssinante(int id, AssinanteRequest assinanteRequest)
         {
             var assinante = await _context.Assinantes.FindAsync(id);
-
             if (assinante is null || !assinante.StatusAssinatura)
-            {
-
                 throw new Exception("Assinante não encontrado.");
-            }
 
+            if (string.IsNullOrWhiteSpace(assinanteRequest.NomeCompleto))
+                throw new Exception("Nome completo é obrigatório.");
+
+            if (string.IsNullOrWhiteSpace(assinanteRequest.Email) ||
+                !Regex.IsMatch(assinanteRequest.Email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+                throw new Exception("E-mail inválido.");
+
+            if (assinanteRequest.DataInicioAssinatura > DateTime.UtcNow)
+                throw new Exception("A data de início não pode ser maior que a data atual.");
+
+            if (assinanteRequest.ValorMensal <= 0)
+                throw new Exception("O valor mensal deve ser maior que zero.");
+
+            var meses = ((DateTime.UtcNow.Year - assinanteRequest.DataInicioAssinatura.Year) * 12)
+                        + DateTime.UtcNow.Month - assinanteRequest.DataInicioAssinatura.Month;
+            if (meses == 0)
+                throw new Exception("O tempo de assinatura não pode ser zero.");
+
+            var emailExiste = await _context.Assinantes
+                .AnyAsync(a => a.Email == assinanteRequest.Email && a.Id != id);
+            if (emailExiste)
+                throw new Exception("Já existe um assinante com esse e-mail.");
 
             assinante.NomeCompleto = assinanteRequest.NomeCompleto;
             assinante.Email = assinanteRequest.Email;
